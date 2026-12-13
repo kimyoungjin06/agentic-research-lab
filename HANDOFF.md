@@ -21,3 +21,7 @@
 ## 강의 연동
 
 scripts/check_transfer.py로 실습실 시작 파일의 01·02·05와 교보재 모델을 대조했다. 진폭 반감기는 약 2.311299초다. 사용법은 exports/damped-oscillation/references.md에 있다.
+
+## 분석 요청문 개정
+
+[연구 요청문](.agents/skills/model-fitting/prompt.md)에 단위 보류, 교차 검산, 신규 세션 복원, 검토 결과 공개 순서를 반영했다. 기존 데이터와 내보내기 모델은 유지한다.

@@ -21,3 +21,5 @@ Codex는 AGENTS.md를 읽습니다. Claude Code와 Gemini CLI는 각각 CLAUDE.m
 [연구](https://github.com/kimyoungjin06/agentic-research-lab) → [시각화](https://github.com/kimyoungjin06/agentic-visualization-lab) → [강의 백업](https://github.com/kimyoungjin06/agentic-workshop-studio)
 
 [MIT 라이선스](LICENSE) · 외부 자료는 각 출처의 이용 조건을 확인하세요.
+
+[연구 분석과 독립 검토 요청문](.agents/skills/model-fitting/prompt.md)
