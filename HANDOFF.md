@@ -5,3 +5,5 @@
 - 재실행은 프로젝트 폴더에서 의존성을 설치한 뒤 `python analysis/run.py`와 `python -m unittest discover -s analysis -v`로 진행한다.
 - [반감기 근거](wiki/damping.md)와 [시각화 전달 자료](exports/damped-oscillation/references.md)를 확인한다.
 - 다음 작업은 시각화 저장소에서 모델의 원본 커밋을 기록하고 감쇠율에 따른 포락선과 반감기를 비교하는 것이다.
+
+- 심화 실습은 프로젝트에서 `python analysis/compare.py`로 합성 자료 06의 앞 5초를 학습하고 뒤 3초를 평가한다. 지수 모델의 예측 RMSE는 0.04002 mm였다. BMS는 후속 탐색 주제다.
