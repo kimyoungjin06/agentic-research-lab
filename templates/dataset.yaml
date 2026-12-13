@@ -1,0 +1,12 @@
+dataset:
+  name: ""
+  version: ""
+  origin: ""
+  synthetic: null
+  usage_rights: ""
+  sha256: ""
+variables: []  # 각 항목에 name, unit, description을 기록
+validation:
+  preserve_raw: true
+  unknown_unit: hold
+  missing_values: report

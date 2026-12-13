@@ -9,3 +9,8 @@ __pycache__/
 .venv/
 node_modules/
 .DS_Store
+
+# Personal preferences and optional local skills
+/.local/
+/.agents/skills/local-*/
+/.agents/skills/ouroboros-*/

@@ -16,6 +16,15 @@ for name in ("AGENTS.md", "README.md"):
     path = root / name
     if not path.is_file() or "](DESIGN.md)" not in path.read_text(encoding="utf-8"):
         errors.append(name + " → DESIGN.md")
+for item in ("HARNESS.md", "templates/profile.example.md", "templates/brief.md",
+             "templates/seed.yaml", "templates/handoff.md", "templates/wiki-page.md",
+             "scripts/harness.py", "tests/test_harness.py"):
+    if not (root / item).is_file():
+        errors.append(item)
+for skill in ('research-brief', 'quality-review', 'session-handoff', 'knowledge-management', 'data-audit', 'model-fitting', 'research-export'):
+    path = root / ".agents/skills" / skill / "SKILL.md"
+    if not path.is_file() or f"name: {skill}\n" not in path.read_text(encoding="utf-8"):
+        errors.append(skill)
 if errors:
     raise SystemExit("확인 필요 — " + ", ".join(errors))
 print("지침 연결 및 필수 파일 확인 완료")
