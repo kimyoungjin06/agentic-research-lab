@@ -4,7 +4,7 @@
 
 ## 시작하기
 
-1. [공통 지침](AGENTS.md)과 [현재 상태](HANDOFF.md)를 읽습니다.
+1. [공통 지침](AGENTS.md), [설계 기준](DESIGN.md)과 [현재 상태](HANDOFF.md)를 읽습니다.
 2. [감쇠진동 실습](projects/damped-oscillation/README.md)을 확인합니다. 초와 밀리초로 기록한 합성 자료를 비교합니다.
 3. 저장소 루트에서 `python3 scripts/check_setup.py`로 지침 연결과 필수 파일을 검사합니다. Python 3 표준 라이브러리만 사용합니다.
 
