@@ -1,6 +1,7 @@
 # 세션 인계
 
-- 현재 상태 — 초기 구조와 [첫 작업 계획](projects/damped-oscillation/README.md)을 마련했다.
-- 검증 범위 — python3 scripts/check_setup.py로 구조를 확인한다. 분야별 실습은 아직 실행 전이다.
-- 다음 작업 — 감쇠진동 합성 CSV와 시간 단위를 바꾼 비교용 CSV를 만들고 감쇠율 일치 여부를 검사한다.
-- 이어서 기록할 항목 — 입력 버전, 실행 명령, 결과 경로, 보류 사유.
+[감쇠진동 v1](projects/damped-oscillation/README.md)의 합성 데이터 세 파일을 검증했다. 01과 02의 γ는 모두 0.299895 s⁻¹이다. 05는 단위 누락을 보여 주는 보류 사례다.
+
+- 재실행은 프로젝트 폴더에서 의존성을 설치한 뒤 `python analysis/run.py`와 `python -m unittest discover -s analysis -v`로 진행한다.
+- [반감기 근거](wiki/damping.md)와 [시각화 전달 자료](exports/damped-oscillation/references.md)를 확인한다.
+- 다음 작업은 시각화 저장소에서 모델의 원본 커밋을 기록하고 감쇠율에 따른 포락선과 반감기를 비교하는 것이다.

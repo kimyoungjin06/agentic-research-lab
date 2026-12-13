@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "synthetic": true,
+  "samples": 401,
+  "gamma_per_s": {
+    "01.csv": 0.29989510221749555,
+    "02.csv": 0.29989510221749555
+  },
+  "held": {
+    "05.csv": "시간 단위 확인 전 보류"
+  },
+  "metrics": {
+    "delta_gamma_per_s": 0.0,
+    "gamma_error_per_s": 0.00010489778250444282,
+    "period_error_s": 2.2630291896308385e-05,
+    "rmse_mm": 0.03797033832591692
+  },
+  "limits": {
+    "delta_gamma_per_s": 1e-08,
+    "gamma_error_per_s": 0.005,
+    "period_error_s": 0.002,
+    "rmse_mm": 0.06
+  },
+  "sha256": {
+    "01.csv": "f0e549a3fae53752726e7db6e9059d8b91a9e4dec2186eb5df543a70d7042da1",
+    "02.csv": "ba5aea8bbe9033677bc6816628b513e31c9d178d93ffd797751f7c9584992a2a",
+    "05.csv": "eb99e39e0b32ce9b57b1767b3b0b96fa317df1a5c94584abf92e04edb8275c59"
+  }
+}

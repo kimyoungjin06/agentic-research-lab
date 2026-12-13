@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "synthetic": true,
+  "equation": "x = A*exp(-gamma*t)*cos(omega*t+phi)+c",
+  "parameters": {
+    "A": 7.998631059865323,
+    "gamma": 0.29989510221749555,
+    "omega": 7.854203812630598,
+    "phi": 0.10009937462141576,
+    "c": 0.3997671858049421
+  },
+  "units": {
+    "x": "mm",
+    "t": "s",
+    "A": "mm",
+    "gamma": "1/s",
+    "omega": "rad/s",
+    "phi": "rad",
+    "c": "mm"
+  },
+  "period_s": 0.7999773697081037,
+  "amplitude_half_life_s": 2.311298768918367,
+  "data_sha256": "f0e549a3fae53752726e7db6e9059d8b91a9e4dec2186eb5df543a70d7042da1"
+}
