@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "synthetic": true,
+  "sha256": "aa408061444ec8187f6be59fcbb6f2daf616537a3957b003a4860be65e4fdf8e",
+  "ambient_C": 20,
+  "initial_C": 84.0,
+  "rate_per_s": 0.01155245300933,
+  "validation_s": 180,
+  "residuals_C": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ]
+}

@@ -25,6 +25,11 @@ for skill in ('research-brief', 'quality-review', 'session-handoff', 'knowledge-
     path = root / ".agents/skills" / skill / "SKILL.md"
     if not path.is_file() or f"name: {skill}\n" not in path.read_text(encoding="utf-8"):
         errors.append(skill)
+for skill, role in (("interview", "socratic-interviewer"), ("seed", "seed-architect")):
+    folder = root / ".agents/skills" / ("ouroboros-" + skill)
+    for item in ("SKILL.md", "SOURCE.md", "LICENSE", f"references/agents/{role}.md"):
+        if not (folder / item).is_file():
+            errors.append(f"{skill}/{item}")
 if errors:
     raise SystemExit("확인 필요 — " + ", ".join(errors))
 print("지침 연결 및 필수 파일 확인 완료")
