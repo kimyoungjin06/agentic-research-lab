@@ -52,7 +52,7 @@ python -m unittest discover -s analysis -v
 
 ## 심화 실습 · 수식도 데이터에서 찾을 수 있을까?
 
-[학생용 교보재](https://kimyoungjin06.github.io/agentic-visualization-lab/)에서 감쇠율을 바꾼 다음 아래 질문을 제시한다.
+[학생용 교보재](https://kimyoungjin06.github.io/agentic-visualization-lab/fit/)에서 감쇠율을 바꾼 다음 아래 질문을 제시한다.
 
 > 감쇠 법칙을 모른다고 하자. 처음 5초로만 계수를 적합하고, 뒤 3초의 위치를 예측해 보자. 어느 진폭 모델이 관측값에 가장 가까울까?
 

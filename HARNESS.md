@@ -10,13 +10,13 @@ python3 scripts/harness.py status
 python3 scripts/harness.py new first-study
 ```
 
-새 작업의 개요, 간단한 YAML 명세와 인계 양식은 runs/first-study/에 생긴다. 기존 이름은 덮어쓰지 않는다. 원본을 먼저 확인하고 합격 기준을 기록한 뒤 실행한다. 검증된 지식은 wiki/에, 선별한 과거 공개 자료는 archive/에 둔다.
+새 작업의 개요, 간단한 YAML 명세와 인계 양식은 runs/first-study/에 생긴다. 기존 이름은 덮어쓰지 않는다. 원본을 먼저 확인하고 합격 기준을 기록한 뒤 실행한다. 검증된 지식은 wiki/에 남기고 이전 공개 판은 Git 이력에서 확인한다.
 
 ## 개인화
 
 원할 때만 `python3 scripts/harness.py init`을 실행하고 .local/profile.md를 편집한다. 에이전트는 AGENTS.md의 지시에 따라 이 파일을 읽는다. status는 파일 유무만 표시한다. 세션이 바뀌어도 같은 복사본에서 유지된다. 파일을 저장소 밖으로 옮기면 기본값으로 돌아간다.
 
-개인 스킬은 .agents/skills/local-이름/SKILL.md에 둔다. 공식 [Ouroboros](https://github.com/Q00/ouroboros)의 인터뷰와 Seed는 선택 사항이다. [인터뷰](.agents/skills/ouroboros-interview/SKILL.md)와 [명세](.agents/skills/ouroboros-seed/SKILL.md)는 출처와 MIT 라이선스를 포함해 고정했다. MCP를 사용할 수 없으면 각 스킬의 Path B와 동봉된 역할 문서를 쓴다. 정식 명세와 간단한 templates/seed.yaml을 구별한다. 외부 MCP 서버나 API 키 없이 아래 기본 절차를 사용할 수 있다.
+개인 스킬은 .agents/skills/local-이름/SKILL.md에 둔다. 기본 실습은 이 저장소에 포함된 스킬과 templates/seed.yaml로 진행한다.
 
 Git 제외는 암호화가 아니다. .local/, runs/, private/, 개인 스킬은 직접 압축하거나 강제 추가하지 않는다. 비밀키나 개인 식별 자료를 프로필에 쓰지 않는다. 공유 전 git status와 내보내기 목록을 대조한다.
 

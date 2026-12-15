@@ -1,6 +1,6 @@
 # 감쇠진동 교보재 입력 v1
 
-[연구 예제와 생성 조건](../../projects/damped-oscillation/README.md) · [검증 기록](validation.json) · [모델](model.json)
+[연구 예제와 생성 조건](../../projects/damped-oscillation/README.md) · [검증 기록](validation.json) · [모델](model.json) · [전달 기준 커밋](https://github.com/kimyoungjin06/agentic-research-lab/tree/5cd7be8/exports/damped-oscillation)
 
 공개 실습용 합성 자료다. data.csv는 01.csv의 사본이며 SHA-256은 모델에 기록했다. 시각화에서는 t를 초로 입력하고 변위 x를 mm로 표시한다. 평형 위치 c를 중심으로 포락선 c ± A exp(−γt)를 그린다. 반감기는 진폭 기준이다.
 

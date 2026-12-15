@@ -8,4 +8,4 @@ $$T(t)=20+64e^{-kt}$$
 
 저장소 루트에서 `python3 projects/cooling/fit.py`를 실행해 [공개 모델](../../exports/cooling/model.json)과 대조한다. 잔차는 관측값에서 예측값을 뺀 값이다. 180초 검증점을 포함한 네 점에서 허용 오차는 0.00000001 °C다. 실제 냉각 실험의 정밀도를 나타내지 않는다.
 
-원자료의 SHA-256과 단위를 확인한 뒤 모델 파일을 시각화 저장소의 `examples/physics/cooling/`과 강의 저장소의 `lecture-modules/cooling/`에 그대로 전달한다. 새 세션은 모델 파일만으로 예측을 다시 계산한다.
+[전달 기준 커밋의 계산 코드와 관측값](https://github.com/kimyoungjin06/agentic-research-lab/tree/d4cfb3f/projects/cooling)으로 원자료의 SHA-256과 단위를 확인한 뒤 모델 파일을 시각화 저장소의 `examples/physics/cooling/`과 강의 저장소의 `lecture-modules/cooling/`에 그대로 전달한다. 새 세션은 모델 파일만으로 예측을 다시 계산한다.
