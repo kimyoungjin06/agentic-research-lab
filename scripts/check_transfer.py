@@ -28,7 +28,7 @@ if args.model:
     for key in ("data_sha256", "units", "parameters", "equation", "amplitude_half_life_s"):
         equal(model[key], other[key], key)
 if args.lab:
-    for name in ("01.csv", "02.csv", "05.csv"):
+    for name in ("01.csv", "02.csv", "05.csv", "06.csv"):
         dest = args.lab / ("data" if name == "01.csv" else "tools/inputs") / name
         equal((data / name).read_bytes(), dest.read_bytes(), name)
 print(f"OK  half-life={half:.6f} s  workshop={bool(args.lab)}  visualization={bool(args.model)}")

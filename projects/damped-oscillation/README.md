@@ -50,15 +50,17 @@ python -m unittest discover -s analysis -v
 
 [시각화 전달 자료](../../exports/damped-oscillation/references.md)
 
-## 심화 실습 · 수식도 데이터에서 찾을 수 있을까?
+## 뒤 3초의 변위 예측
 
-[학생용 교보재](https://kimyoungjin06.github.io/agentic-visualization-lab/fit/)에서 감쇠율을 바꾼 다음 아래 질문을 제시한다.
+> 앞 5초의 관측값으로 모델을 적합한다. 남은 3초의 위치를 예측할 때 어느 모델의 오차가 가장 작을까?
 
-> 감쇠 법칙을 모른다고 하자. 처음 5초로만 계수를 적합하고, 뒤 3초의 위치를 예측해 보자. 어느 진폭 모델이 관측값에 가장 가까울까?
+[06.csv](data/06.csv)는 0~8초를 0.02초 간격으로 기록한 합성 변위다. 프로젝트 폴더에서 아래 명령을 실행한다. `time_s` 또는 `time_ms`와 `position_mm` 두 열을 가진 등간격 CSV로 바꿔 실행할 수 있다. `--train-seconds`는 첫 관측부터 학습에 쓸 구간의 길이를 정한다. 학습에 10점 이상, 이후 검증에 1점 이상 필요하며, 단위나 값이 불명확한 CSV는 보류한다.
 
-프로젝트 폴더에서 `python analysis/compare.py`를 실행한다. [비교 코드](analysis/compare.py)가 새 합성 자료 06.csv를 임시 폴더에 재현한다. 시드 42의 두 번째 잡음 표본을 쓰며 γ = 0.55 s⁻¹이다. 나머지 생성 조건은 01과 같다. 강의 초안과 대조한 SHA-256은 `4854c68acde5ea046f4a36a8371344e4a785575c511b14097bbc087249b5280b`이다.
+```sh
+python analysis/compare.py data/06.csv --train-seconds 5
+```
 
-위치 모델은 c + E(t) cos(ωt + φ)이다. 각 후보의 계수를 처음 251점으로 독립 적합하고 남은 150점의 RMSE를 구했다.
+위치 모델은 c + E(t) cos(ωt + φ)이다. 각 후보의 계수는 0~5초의 251점으로 적합하고, 5.02~8초의 150점으로 예측 RMSE를 구한다.
 
 | 진폭 E(t) | 학습 RMSE (mm) | 예측 RMSE (mm) |
 |---|---:|---:|
@@ -66,12 +68,10 @@ python -m unittest discover -s analysis -v
 | A/(1+kt) | 0.35277 | 0.52724 |
 | A exp(−γt) | 0.04030 | 0.04002 |
 
-지수 모델의 γ 추정치는 0.54763 s⁻¹이다. 생성식을 후보에 포함한 합성 실험이므로 이 결과만으로 실제 계의 감쇠 법칙을 확정할 수 없다.
+이 CSV의 지수 감쇠율 추정치는 0.54763 s⁻¹이다. 이 결론은 생성식을 후보에 포함한 합성 자료에서의 예측 성능에 적용된다.
 
-### Bayesian Machine Scientist로 확장하기
+### Machine Scientist 입력과 검산
 
-Roger Guimerà 외, [A Bayesian machine scientist to aid in the solution of challenging scientific problems](https://doi.org/10.1126/sciadv.aav6971), Science Advances (2020).
+[06.csv](data/06.csv)의 `time_s`를 독립변수로, `position_mm`를 목표값으로 쓴다. 수식 탐색에는 처음 251점만 제공한다. 후보식을 결정한 뒤 남은 150점에서 RMSE를 계산해 위의 기준과 비교한다. [비교 코드](analysis/compare.py)는 세 후보식을 최소제곱법으로 적합한다. [Bayesian Machine Scientist 논문](https://pmc.ncbi.nlm.nih.gov/articles/PMC6994216/)은 적합도와 수식의 사전확률을 이용한 구조 탐색을 설명한다.
 
-위 코드는 미리 정한 세 식을 최소제곱법으로 비교한다. 논문의 방법은 수식 구조를 탐색하며 데이터와의 적합도와 수식의 사전확률을 함께 고려한다. 여기서는 원 연구 소프트웨어를 실행하지 않았다.
-
-후속 실습에서는 독립적으로 구한 평형 위치를 기준으로 진폭 봉우리를 추출하고 시간과 진폭을 무차원화한다. 학습 구간에서만 후보식을 탐색한 뒤, 진폭이 음수가 되거나 발산하는 후보를 검토한다. 동일한 관측량과 평가 구간으로 기준 모델과 비교하고 별도 실험으로 재검증한다. 5초 동안 봉우리 수가 적으므로 실제 탐색에는 더 긴 기록이나 반복 측정을 권한다.
+이 입력은 [ERICA 실습의 06번 합성 자료](https://github.com/kimyoungjin06/agentic-workshop-studio/blob/d353ea9d08a3101732019fbe2a7e211a5d8157399fc9b76568b4d075186d7a52/workshops/hanyang-erica-ai/lab/tools/inputs/06.csv)로, SHA-256은 `4854c68acde5ea046f4a36a8371344e4a785575c511b14097bbc087249b5280b`이다. 생성 시 감쇠율은 0.55 s⁻¹이고, 잡음은 시드 42에서 두 번째로 생성한 401점 표본이다. 나머지 생성 조건은 01과 같다.

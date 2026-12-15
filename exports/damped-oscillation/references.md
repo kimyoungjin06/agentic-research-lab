@@ -16,4 +16,4 @@
 python3 scripts/check_transfer.py --lab ../agentic-workshop-studio/workshops/hanyang-erica-ai/lab --model ../agentic-visualization-lab/examples/physics/damped-oscillation/model.json
 ```
 
-연구 원본과 배포용 01·02·05의 바이트, 교보재 모델의 단위·계수·수식과 진폭 반감기를 비교한다. [실습실](https://kimyoungjin06.github.io/agentic-visualization-lab/erica/)의 시작 ZIP을 풀었다면 --lab에 그 안의 lab 경로를 넣는다. 다른 연구에 적용할 때는 이 예제의 파일 이름과 비교 기준부터 바꾼다.
+연구 원본과 배포용 01·02·05·06의 바이트, 교보재 모델의 단위·계수·수식과 진폭 반감기를 비교한다. [실습실](https://kimyoungjin06.github.io/agentic-visualization-lab/erica/)의 시작 ZIP을 풀었다면 --lab에 그 안의 lab 경로를 넣는다. 다른 연구에 적용할 때는 이 예제의 파일 이름과 비교 기준부터 바꾼다.
